@@ -1,0 +1,9 @@
+date,region,product,units,revenue
+2026-11-24,North,Industrial Pump,3,186000.00
+2026-11-24,South,Control Panel,5,242500.00
+2026-11-25,North,Control Panel,2,97000.00
+2026-11-26,East,Industrial Pump,1,62000.00
+2026-11-27,West,Safety Valve,12,54000.00
+2026-11-27,South,Industrial Pump,4,248000.00
+2026-11-28,North,Safety Valve,8,36000.00
+2026-11-29,West,Control Panel,3,145500.00
